@@ -1,0 +1,6 @@
+{
+  "name": "CryptoML Dataset Builder",
+  "description": "Dashboard for importing historic cryptocurrency price data to build datasets for predictive machine learning models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
